@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "data": "MAI 2026 · SÁBADO",
+    "titulo": "Festa do Padroeiro",
+    "descricao": "Celebração solene em honra a Santo Ambrósio, com missa festiva e procissão."
+  },
+  {
+    "id": 2,
+    "data": "JUN 2026 · DOMINGO",
+    "titulo": "Corpus Christi",
+    "descricao": "Procissão eucarística pelas ruas do bairro, seguida de missa solene."
+  },
+  {
+    "id": 3,
+    "data": "JUL 2026 · SÁBADO",
+    "titulo": "Retiro Espiritual",
+    "descricao": "Um dia de oração e renovação espiritual para toda a comunidade paroquial."
+  }
+]
